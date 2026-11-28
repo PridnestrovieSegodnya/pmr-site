@@ -1,0 +1,6 @@
+Draco glTF decoder
+The Draco Authors, Google
+https://github.com/google/draco
+
+The WebAssembly decoder and JavaScript wrapper in this directory are provided
+under Apache License 2.0, reproduced in LICENSE.txt.

@@ -1,0 +1,4 @@
+User-agent: *
+Disallow: /
+Sitemap: https://pridnestroviesegodnya.github.io/pmr-site/sitemap.xml
+Sitemap: https://pridnestroviesegodnya.github.io/pmr-site/news-sitemap.xml

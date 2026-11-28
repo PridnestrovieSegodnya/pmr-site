@@ -1,0 +1,41 @@
+{
+  "source": "Open-Meteo",
+  "values": {
+    "tiraspol": {
+      "temperature": -0.6,
+      "observedAt": "2026-11-28T10:30:00.000Z"
+    },
+    "bendery": {
+      "temperature": -0.8,
+      "observedAt": "2026-11-28T10:30:00.000Z"
+    },
+    "rybnitsa": {
+      "temperature": -1.5,
+      "observedAt": "2026-11-28T10:30:00.000Z"
+    },
+    "dubossary": {
+      "temperature": -0.9,
+      "observedAt": "2026-11-28T10:30:00.000Z"
+    },
+    "grigoriopol": {
+      "temperature": -0.9,
+      "observedAt": "2026-11-28T10:30:00.000Z"
+    },
+    "slobodzeya": {
+      "temperature": -0.8,
+      "observedAt": "2026-11-28T10:30:00.000Z"
+    },
+    "kamenka": {
+      "temperature": -1.4,
+      "observedAt": "2026-11-28T10:30:00.000Z"
+    },
+    "dnestrovsk": {
+      "temperature": -0.2,
+      "observedAt": "2026-11-28T10:30:00.000Z"
+    },
+    "parkany": {
+      "temperature": -0.5,
+      "observedAt": "2026-11-28T10:30:00.000Z"
+    }
+  }
+}

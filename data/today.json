@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T10:01:45.025Z",
+  "updated": "2026-12-02T11:31:52.869Z",
   "rates": {
     "date": "2026-12-02",
     "source": "https://www.cbpmr.net/kursval.php",
@@ -12,22 +12,36 @@
       "eur": 17.5603,
       "mdl": 0.8714
     },
-    "checked": "2026-12-02T10:01:45.025Z"
+    "checked": "2026-12-02T11:31:52.869Z"
   },
   "weather": {
     "tiraspol": {
-      "t": -4.2,
-      "tmin": -9.1,
-      "tmax": -2.8,
-      "code": 2,
-      "time": "2026-12-02T10:00:00.000Z"
+      "t": -3.2,
+      "tmin": -9.4,
+      "tmax": -3,
+      "code": 3,
+      "time": "2026-12-02T11:30:00.000Z"
     },
     "rybnita": {
-      "t": -6.4,
-      "tmin": -11.9,
-      "tmax": -4.7,
+      "t": -5.3,
+      "tmin": -12.1,
+      "tmax": -4.8,
       "code": 3,
-      "time": "2026-12-02T10:00:00.000Z"
+      "time": "2026-12-02T11:30:00.000Z"
     }
+  },
+  "fuel": {
+    "source": "https://www.sheriff.md/activities/nefteprodukty/ceny_po_regionam/",
+    "city": "tiraspol",
+    "prices": {
+      "95": 25.7,
+      "98": 29.1,
+      "95p": 26,
+      "dt": 28.5,
+      "dte": 28.7
+    },
+    "checked": "2026-12-02T11:31:52.869Z",
+    "changed": "2026-12-02T11:31:52.869Z",
+    "prev": null
   }
 }

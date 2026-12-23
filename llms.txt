@@ -2,3 +2,9 @@
 
 > Новости, разборы и консультации редакции для жителей Приднестровья.
 
+- [Разборы](https://pridnestroviesegodnya.github.io/pmr-site/stati/)
+- [Архив публикаций](https://pridnestroviesegodnya.github.io/pmr-site/novosti/)
+- [О редакции](https://pridnestroviesegodnya.github.io/pmr-site/o-redakcii/)
+- [Источники и проверка сведений](https://pridnestroviesegodnya.github.io/pmr-site/principy/)
+- [Контакты](https://pridnestroviesegodnya.github.io/pmr-site/kontakty/)
+- [RSS](https://pridnestroviesegodnya.github.io/pmr-site/rss.xml)
